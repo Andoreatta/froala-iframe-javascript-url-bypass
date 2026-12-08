@@ -107,6 +107,10 @@ Look for `javascript%3A//`, restored `javascript://` attributes containing encod
 6. Do not rely on DOMPurify applied to a bare URL string or to the still-encoded scheme.
 7. Do not treat removal of `iframe` as sufficient on its own.
 
+## Follow-up
+
+Froala 5.6.1 blocks the original literal-colon payload, but a pre-encoded colon variant still executes. See the separate [5.6.1 encoded-colon bypass](https://github.com/Andoreatta/froala-5.6.1-encoded-colon-bypass) repository.
+
 ## Disclosure
 
 Reported privately to the vendor. This repository contains only a benign marker (`window.__poc = 1`); it reads no cookies, storage, tokens, or personal data and sends no network callbacks.
