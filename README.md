@@ -39,6 +39,10 @@ Open **http://127.0.0.1:4190/**.
 
 The page loads pinned Froala 5.6.0 and DOMPurify 3.5.0 from jsDelivr. Froala is not redistributed in this repository.
 
+### License note
+
+No Froala license key is configured. Froala 5.6.0 displays a licensing notice, but the notice does not disable editor initialization or `html.set()`. The bypass still executes without a key. Adding the public trial key would introduce an external license check and is not required for this reproduction.
+
 ## What is included
 
 | File | Purpose |
