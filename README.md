@@ -37,7 +37,7 @@ Open **http://127.0.0.1:4190/**.
 - `?dp=on` — DOMPurify 3.5.0 supplied through `editor.opts.DOMPurify`
 - `?dp=off` — no DOMPurify
 
-The page loads pinned Froala 5.6.0 and DOMPurify 3.5.0 from jsDelivr. Froala is not redistributed in this repository.
+The page auto-runs the payload and includes **Run proof** and **Reset** controls for repeated demonstrations. It loads pinned Froala 5.6.0 and DOMPurify 3.5.0 from jsDelivr. Froala is not redistributed in this repository.
 
 ### License note
 
@@ -57,7 +57,7 @@ No Froala license key is configured. Froala 5.6.0 displays a licensing notice, b
 | Path | Result |
 |-|-|
 | `editor.html.set(payload)` | Executes; `window.__poc = 1` |
-| Code View paste into `textarea.fr-code`, toggle back | Executes; `window.__poc = 1` |
+| Code View: write into `textarea.fr-code`, toggle back | Executes; `window.__poc = 1` |
 | Initialize Froala on a prefilled `<textarea>` | Executes; `window.__poc = 1` |
 | `editor.html.insert(payload)` | **Does not execute**; keeps `javascript%3A//` |
 | Initialize on a prefilled `<div>` | Executes natively from HTML parsing; **not attributable to Froala** |
